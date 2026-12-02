@@ -1,6 +1,6 @@
 {
   "version": "0.5.3",
-  "release": "https://github.com/DoggyDudeAF7/mollythedog/releases/tag/gtv-v0.5.3",
+  "release": "https://github.com/DoggyDudeAF7/mollythedog/releases/tag/gtv-v0.5.3-bug-fix",
   "downloads": [
     {
       "id": "windows-x64",
@@ -33,7 +33,7 @@
       "file": "GTV-0.5.3-x64.dmg",
       "bytes": 676990420,
       "sha256": "42fd219104b9650daaec4c645c5f3ca8b1555425ea72825c505a192591274eae",
-      "url": "https://github.com/DoggyDudeAF7/mollythedog/releases/download/gtv-v0.5.3/GTV-0.5.3-x64.dmg"
+      "url": "https://github.com/DoggyDudeAF7/mollythedog/releases/download/gtv-v0.5.3-bug-fix/GTV-0.5.3-x64.dmg"
     },
     {
       "id": "mac-silicon",
