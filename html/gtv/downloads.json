@@ -31,8 +31,8 @@
       "description": "Intel",
       "format": "DMG",
       "file": "GTV-0.5.3-x64.dmg",
-      "bytes": 674036685,
-      "sha256": "62d2ebd29dae4f86b413d07a77a67ebb3b8b994a0ac11c3c7231399840384106",
+      "bytes": 676990420,
+      "sha256": "42fd219104b9650daaec4c645c5f3ca8b1555425ea72825c505a192591274eae",
       "url": "https://github.com/DoggyDudeAF7/mollythedog/releases/download/gtv-v0.5.3/GTV-0.5.3-x64.dmg"
     },
     {
